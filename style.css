@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 6px solid #6f6f6f;
+}
+
+nav h1{
+    color: #717171;
+    font-family: 'playfair Display', sans-serif;
+    font-size: 30px;
+}
+nav .onglets {
+    margin-top: 4px;
+    margin-left: 300px;
+}
+
+nav .onglets a{
+    text-decoration: none;
+    color: #000;
+    margin-right: 12px;
+    margin-bottom: 2px solid #000;
+    padding-bottom: 6px;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: url(images/focus.jpg);
+    background-size: cover;
+    color: #fff;
+    padding: 40px;
+}
+
+header h1{
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 50px;
+}
+
+header h4{
+    margin-top: -20px;
+    font-size: 20px;
+    align-items: center;
+    border-bottom: 1px solid #fff;
+}
+
+header button{
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-size: 20px;
+    font-family: 'Playfair Display', sans-serif;
+    cursor: pointer;
+    outline: none;
+}
+
+.main {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.main .container .card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.main .container .card .left{
+    flex: 0 0 30%;
+    padding: 25px;
+    background-color: #000;
+    color: #fff;
+}
+
+.main .container .card.right{
+    flex: 0 0 70%;
+}
+
+.main .container .card .right img{
+    height: 350px;
+    width: 450px;
+    margin-top: 8px;
+}
+
+footer{
+    margin-top: 50px;
+    border-top: 5px solid #6f6f6f;
+    color: #fff;
+    background-color: #000;
+    padding: 30px 110px;
+}
+
+footer h1{
+    font-family: 'Playfair Display', sans-serif;
+    /* border-bottom: 5px solid #fff; */
+    width: 18%;
+    text-decoration: underline;
+}
+
+footer .services{
+    margin-top: -10px;
+    display: flex;
+    /* flex-wrap: wrap; */
+}
+footer .services .service {
+    margin-right: 30px;
+    padding: 10px;
+}
+
+footer .services .service p{
+    max-width: 300px;
+}
+
+footer #Contacts {
+    text-align: center;
+    color: rgb(181,181, 181);
+    border-top: 2px solid #fff;
+
+}
+
+
+
+@media screen and (max-width: 680px){
+    nav .onglets{
+        margin-left: 0 ;
+        margin-bottom: 22px;
+    }
+    .main .card{
+        margin: 10px;
+    }
+    .main .container .card .right img{
+        height: 100%;
+        width: 100%;
+        margin-top: 0px;
+    }
+    .main .container .card {
+        display: block;
+    }
+    
+    footer {
+        /* margin: 10px; */
+        padding: 30px;
+    }
+    footer .services{
+        flex-wrap: wrap;
+    }
+}
+
+
+
+
